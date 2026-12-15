@@ -10,8 +10,9 @@ I grew alongside a major Indonesian tech company from startup phase to public
 company. My foundation is System Engineering plus a Master's in Computational
 Science from Institut Teknologi Bandung.
 
-Technologies I've been working with recently: DevOps, GitOps, Kubernetes,
-Google Cloud Platform (GCP), Terraform, Linux.
+I specialize in turning complex, manual legacy environments into automated,
+high-velocity GitOps platforms. Technologies I've been working with recently:
+DevOps, GitOps, Kubernetes, Google Cloud Platform (GCP), Terraform, Linux.
 
 This blog is where I write up what I build and break in my homelab.
 

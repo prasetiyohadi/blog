@@ -45,10 +45,12 @@ jobs:
           HUGO_ENVIRONMENT: production
           HUGO_ENV: production
         run: |
+          # configure-pages returns an http:// base_url for the custom domain, which
+          # put http:// into og:url, og:image and twitter:image. Keep the https URL.
           hugo \
             --gc \
             --minify \
-            --baseURL "${{ steps.pages.outputs.base_url }}/"
+            --baseURL "https://blog.pras.my.id/"
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

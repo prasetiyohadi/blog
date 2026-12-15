@@ -1,5 +1,5 @@
 ---
-title: "The Kubernetes `view` role is not read-only: bootstrapping ArgoCD for my homelab"
+title: "The Kubernetes view role is not read-only: bootstrapping ArgoCD for my homelab"
 date: 2026-12-14T20:00:00+07:00
 tags: ["k3s", "argocd", "gitops", "kubevirt", "homelab"]
 draft: true

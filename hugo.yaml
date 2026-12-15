@@ -76,11 +76,15 @@ params:
   # Used in the home page <title> only: "Pras' Labs: The Hands-On Engineer" (layouts/partials/head.html).
   tagline: "The Hands-On Engineer"
 
+  # Logo files come from the design system (pras-labs/design, assets/logo). The ICO holds 16, 32 and 48px.
   assets:
-    favicon: "/favicon.png"
-    favicon16x16: "/favicon.png"
-    favicon32x32: "/favicon.png"
-    apple_touch_icon: "/favicon.png"
+    favicon: "/favicon.ico"
+    favicon16x16: "/favicon-16x16.png"
+    favicon32x32: "/favicon-32x32.png"
+    apple_touch_icon: "/apple-touch-icon.png"
+
+  # Default share image for pages without their own cover (1200 x 630, mark and name). Posts with `cover.image` keep theirs.
+  images: ["og-image.png"]
 
   homeInfoParams:
     Title: "Hi, I'm Pras"

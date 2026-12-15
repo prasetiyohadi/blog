@@ -2,7 +2,7 @@
 title: "The Kubernetes view role is not read-only: bootstrapping ArgoCD for my homelab"
 date: 2026-12-14T20:00:00+07:00
 tags: ["k3s", "argocd", "gitops", "kubevirt", "homelab"]
-draft: true
+draft: false
 cover:
   image: "/images/2026-12-11-m0-5-argocd-bootstrap.header.png"
   alt: "Header image: the post title, a terminal where the read-only identity gets \"no\" for kubectl auth can-i and Forbidden for get secrets, and the aggregated view ClusterRole with an update grant on expand-vm-spec from KubeVirt"

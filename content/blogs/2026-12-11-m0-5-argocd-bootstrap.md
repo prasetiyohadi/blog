@@ -1,5 +1,6 @@
 ---
 title: "The Kubernetes view role is not read-only: bootstrapping ArgoCD for my homelab"
+description: "I thought that the cluster role `view` is a fixed role. I just know that it can be expanded and it does not limit only to read only permission sets."
 date: 2026-12-14T20:00:00+07:00
 tags: ["k3s", "argocd", "gitops", "kubevirt", "homelab"]
 draft: false
